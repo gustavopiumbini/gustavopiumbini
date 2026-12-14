@@ -4,7 +4,8 @@
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/gustavopiumbini/"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=0077B5&amp;logoColor=white&amp;style=for-the-badge" height="25" alt="LinkedIn"></a>
-  <a href="https://github.com/gustavopiumbini?tab=repositories">Todos os repositórios</a>
+  &nbsp;
+  <a href="https://github.com/gustavopiumbini?tab=repositories"><img src="https://img.shields.io/static/v1?message=Todos%20os%20reposit%C3%B3rios&amp;logo=github&amp;label=&amp;color=263649&amp;logoColor=white&amp;style=for-the-badge" height="25" alt="Todos os repositórios"></a>
 </div>
 
 <div data-importer="profile-views" align="center">
