@@ -10,19 +10,38 @@
 
 Estudo Ciência da Computação na **Universidade Vila Velha (UVV)** e desenvolvo aplicações web, integrações com agentes de IA e ferramentas de monitoramento. Em cibersegurança, estudo operações de SOC e análise de logs. Também dou aulas de inglês na Wizard by Pearson.
 
-## Projetos em destaque
+<h2 data-importer="text" align="left">Projetos em destaque</h2>
 
-**[NetPulse](https://github.com/gustavopiumbini/netpulse)** · Redes e observabilidade  
-Painel local para acompanhar perda de pacotes, latência e portas TCP, com alertas e histórico. O monitor animado no topo foi inspirado neste projeto.
-
-**[Roblox Vibe Coding Toolkit](https://github.com/gustavopiumbini/robloxcodingtoolkit)** · Agentes e automação  
-Kit que conecta Codex e Claude Code ao Roblox Studio via MCP, com skills e utilitários para Luau.
-
-**[DropMon](https://github.com/gustavopiumbini/Backend-UVV-3Periodo)** · Backend e catálogo  
-Painel para gerenciar catálogo e estoque de drops de streetwear da Tsey Studios. Projeto da UVV com ASP.NET Core e SQLite.
-
-**[Menu Mágico](https://github.com/gustavopiumbini/ifood-genai-menu)** · Python e Streamlit  
-Protótipo que monta descrições de pratos para delivery com regras de escrita e tons selecionáveis.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gustavopiumbini/netpulse">NetPulse ↗</a></h3>
+      <p><strong>Redes e observabilidade</strong></p>
+      <p>Monitore latência, perda de pacotes e portas TCP em um painel local com histórico e alertas.</p>
+      <p><code>Python · SQLite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gustavopiumbini/robloxcodingtoolkit">Roblox Vibe Coding Toolkit ↗</a></h3>
+      <p><strong>Agentes e automação</strong></p>
+      <p>Conecte Codex ou Claude Code ao Roblox Studio via MCP, com skills e utilitários reutilizáveis.</p>
+      <p><code>Luau · MCP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gustavopiumbini/Backend-UVV-3Periodo">DropMon ↗</a></h3>
+      <p><strong>Backend e catálogo</strong></p>
+      <p>Gerencie produtos, estoque e drops de streetwear em um painel inspirado na Tsey Studios.</p>
+      <p><code>C# · ASP.NET Core · SQLite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gustavopiumbini/ifood-genai-menu">Menu Mágico ↗</a></h3>
+      <p><strong>Aplicações web</strong></p>
+      <p>Monte descrições de pratos para delivery com regras de escrita e diferentes tons de voz.</p>
+      <p><code>Python · Streamlit</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Linguagens e ferramentas
 
