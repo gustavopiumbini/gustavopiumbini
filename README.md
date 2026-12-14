@@ -2,16 +2,29 @@
   <a href="https://github.com/gustavopiumbini/netpulse"><img src="assets/rede.svg" width="900" alt="Gustavo Piumbini — Backend, redes e automação. Conheça o NetPulse."></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gustavopiumbini/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+<div data-importer="socials" align="center">
+  <a href="https://www.linkedin.com/in/gustavopiumbini/"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=0077B5&amp;logoColor=white&amp;style=for-the-badge" height="25" alt="LinkedIn"></a>
   <a href="https://github.com/gustavopiumbini?tab=repositories">Todos os repositórios</a>
-</p>
+</div>
+
+<div data-importer="profile-views" align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=gustavopiumbini.gustavopiumbini" alt="Visualizações do perfil">
+</div>
+
+<h1 data-importer="text" align="center">hey there 👋</h1>
 
 Estudo **Ciência da Computação na Universidade Vila Velha (UVV)** e dou aulas de inglês na **Wizard by Pearson**.
 
 Gosto de criar ferramentas que ajudam a entender o que acontece nos bastidores de uma aplicação. No **NetPulse**, por exemplo, posso comparar o tempo de resposta de vários hosts e descobrir quando a conexão começou a oscilar. Também estudo análise de logs e operações de segurança (SOC).
 
-## Projetos em destaque
+<h3 data-importer="text" align="left">🔥 My Stats</h3>
+
+<div data-importer="stats" align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gustavopiumbini&amp;theme=dracula" height="150" alt="Estatísticas públicas do GitHub">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gustavopiumbini&amp;theme=dracula" height="150" alt="Repositórios públicos por linguagem">
+</div>
+
+<h2 data-importer="text" align="left">Projetos em destaque</h2>
 
 <table>
   <tr>
