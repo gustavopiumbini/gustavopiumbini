@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-label="Gustavo Piumbini · Backend e redes">
+<style>@media (prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#32445d"/></pattern><linearGradient id="bg"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#102c38"/></linearGradient></defs>
+<rect width="900" height="224" rx="18" fill="url(#bg)"/>
+<rect x="522" y="12" width="360" height="200" fill="url(#grid)"/>
+<g font-family="monospace" fill="#64efce" font-size="18">
+<text x="39" y="58">&gt; @gustavopiumbini</text>
+<text x="36" y="126" font-family="Arial,sans-serif" font-weight="bold" font-size="50" letter-spacing="-2" fill="#f6fbff">Gustavo Piumbini</text>
+<text x="40" y="174" fill="#bcd0e5" font-size="20">Backend · Redes · Automação</text></g>
+<path d="M575,118L623,54" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M575,118L623,54" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M575,118L648,169" stroke="#38667a" stroke-width="1.6"/>
+<path d="M623,54L708,110" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M623,54L708,110" dur="2.26s" repeatCount="indefinite"/></circle>
+<path d="M648,169L708,110" stroke="#38667a" stroke-width="1.6"/>
+<path d="M623,54L753,44" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M623,54L753,44" dur="2.52s" repeatCount="indefinite"/></circle>
+<path d="M708,110L753,44" stroke="#38667a" stroke-width="1.6"/>
+<path d="M708,110L788,165" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M708,110L788,165" dur="2.7800000000000002s" repeatCount="indefinite"/></circle>
+<path d="M753,44L837,88" stroke="#38667a" stroke-width="1.6"/>
+<path d="M788,165L837,88" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M788,165L837,88" dur="3.04s" repeatCount="indefinite"/></circle>
+<path d="M648,169L788,165" stroke="#38667a" stroke-width="1.6"/>
+<path d="M708,110L837,88" stroke="#38667a" stroke-width="1.6"/><circle class="moving" r="3" fill="#99ffdf"><animateMotion path="M708,110L837,88" dur="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="575" cy="118" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle cx="623" cy="54" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle cx="648" cy="169" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle cx="708" cy="110" r="9" fill="#ffbc80" stroke="#102536" stroke-width="2"/>
+<circle cx="753" cy="44" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle cx="788" cy="165" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle cx="837" cy="88" r="5" fill="#64efce" stroke="#102536" stroke-width="2"/>
+<circle class="moving" cx="708" cy="110" r="10" stroke="#ffbc80" fill="none"><animate attributeName="r" values="10;35" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>
