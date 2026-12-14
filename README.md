@@ -57,8 +57,7 @@ Gosto de criar ferramentas que ajudam a entender o que acontece nos bastidores d
   </tr>
 </table>
 
-<details>
-<summary><strong>Linguagens e ferramentas</strong></summary>
+## Linguagens e ferramentas
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="40" alt="Python" title="Python">
@@ -81,5 +80,3 @@ Gosto de criar ferramentas que ajudam a entender o que acontece nos bastidores d
   <img src="https://img.shields.io/badge/Streamlit-B72D48?style=flat-square&amp;logo=streamlit&amp;logoColor=white" height="23" alt="Streamlit">
   <img src="https://img.shields.io/badge/GitHub%20Actions-285EC7?style=flat-square&amp;logo=githubactions&amp;logoColor=white" height="23" alt="GitHub Actions">
 </p>
-
-</details>
